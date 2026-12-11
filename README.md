@@ -4,7 +4,7 @@
 
 **[🔗 Acessar o dashboard interativo](https://datastudio.google.com/reporting/0b7487de-dee9-4419-b299-1b824eaa4fad/page/BnKFG)**
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YasBorba/dashboard-combustiveis-anp/blob/main/03_combustiveis_anp.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YasBorba/dashboard-combustiveis-anp/blob/main/03_combustiveis_anp_.ipynb)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?logo=looker&logoColor=white)
@@ -57,7 +57,7 @@
 | Arquivo | Conteúdo |
 |---|---|
 | `03_combustiveis_anp.ipynb` | Coleta, limpeza e agregação dos dados |
-| `dashboard.png` | Print do dashboard |
+| `dashboard_1.png` `dashboard_2.png` `dashboard_3.png` | Print do dashboard |
 | `README.md` | Este resumo |
 
 ## ▶️ Como executar
