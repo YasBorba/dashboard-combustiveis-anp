@@ -65,9 +65,7 @@
 Clique em **Abrir no Colab** e use *Ambiente de execução → Executar tudo*. Os dados são baixados automaticamente do site da ANP. A última etapa pede autorização da sua conta Google para criar a planilha no seu Drive.
 
 ## 📁 Dados
-
 [Série Histórica de Preços de Combustíveis – ANP](https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/serie-historica-de-precos-de-combustiveis)
 
-## 📬 Contato
-
-[LinkedIn](SEU_LINK_DO_LINKEDIN) · [GitHub](https://github.com/YasBorba)
+## 👤 Contato
+[LinkedIn](https://www.linkedin.com/in/yasborba/) · [GitHub](https://github.com/YasBorba)
